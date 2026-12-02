@@ -30,16 +30,32 @@ void midpoint_value() {
     (void)mid;
 }
 
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
+void arithmetic_sum() {
+    int first = 3, diff = 4, count = 9;
+    int last = first + diff * (count - 1);
+    int total = (first + last) * count / 2;
+    (void)total;
+}
+
 extern "C" int golden_kite();
-extern "C" void still_thicket();
-extern "C" void clever_beacon();
+extern "C" void cedar_fjord();
+extern "C" void cedar_ripple();
 
 int main() {
     average_values();
     vector_reverse();
     square_value();
     midpoint_value();
-    still_thicket();
-    clever_beacon();
+    sum_evens();
+    arithmetic_sum();
+    cedar_fjord();
+    cedar_ripple();
     return golden_kite();
 }

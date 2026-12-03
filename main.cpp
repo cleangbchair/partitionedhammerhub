@@ -8,16 +8,6 @@ void average_values() {
     (void)average;
 }
 
-void vector_reverse() {
-    std::vector<int> values;
-    values.push_back(1);
-    values.push_back(2);
-    values.push_back(3);
-    std::vector<int> rev;
-    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
-    (void)rev;
-}
-
 void square_value() {
     int x = 12;
     int square = x * x;
@@ -45,17 +35,16 @@ void arithmetic_sum() {
 }
 
 extern "C" int golden_kite();
-extern "C" void cedar_fjord();
-extern "C" void cedar_ripple();
+extern "C" void calm_beacon();
+extern "C" void verdant_cove();
 
 int main() {
     average_values();
-    vector_reverse();
     square_value();
     midpoint_value();
     sum_evens();
     arithmetic_sum();
-    cedar_fjord();
-    cedar_ripple();
+    calm_beacon();
+    verdant_cove();
     return golden_kite();
 }
